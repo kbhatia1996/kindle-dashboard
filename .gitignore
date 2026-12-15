@@ -1,0 +1,6 @@
+.DS_Store
+._*
+*.bak
+*.old
+mydashboard_config.lua
+mydashboard_data.lua

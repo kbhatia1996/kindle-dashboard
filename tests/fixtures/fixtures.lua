@@ -1,0 +1,5 @@
+-- Open-Meteo responses captured once, with location fields removed. Used only by the tests.
+return {
+  forecast = {["current_units"]={["time"]="iso8601",["interval"]="seconds",["temperature_2m"]="°C",["apparent_temperature"]="°C",["relative_humidity_2m"]="%",["weather_code"]="wmo code"},["current"]={["time"]="2026-12-15T22:00",["interval"]=900,["temperature_2m"]=13.0,["apparent_temperature"]=12.1,["relative_humidity_2m"]=74,["weather_code"]=0},["daily_units"]={["time"]="iso8601",["temperature_2m_max"]="°C",["temperature_2m_min"]="°C",["precipitation_probability_max"]="%",["sunrise"]="iso8601",["sunset"]="iso8601",["uv_index_max"]=""},["daily"]={["time"]={"2026-12-15"},["temperature_2m_max"]={19.5},["temperature_2m_min"]={9.1},["precipitation_probability_max"]={0},["sunrise"]={"2026-12-15T07:06"},["sunset"]={"2026-12-15T17:26"},["uv_index_max"]={3.7}}},
+  aqi = {["current_units"]={["time"]="iso8601",["interval"]="seconds",["us_aqi"]="USAQI",["pm2_5"]="μg/m³"},["current"]={["time"]="2026-12-15T21:30",["interval"]=3600,["us_aqi"]=160,["pm2_5"]=112.7}},
+}

@@ -261,6 +261,22 @@ Gotchas that cost us time and may save you some:
 
 ## Limitations and ideas
 
+### Keeping the dashboard on screen (the "Sleeping" message)
+
+After 15 minutes of inactivity KOReader suspends the Kindle and draws its sleep screen, whose default text is **"Sleeping"**.
+E-ink keeps an image with no power, so the simplest fix is to stop KOReader drawing anything when it sleeps. These item names are taken
+from KOReader's source (v2026.07.1); the menu they sit under can differ slightly between versions:
+
+1. **Sleep screen > Wallpaper > Leave screen as-is**
+2. **Sleep screen > Sleep screen message > untick "Add custom message to sleep screen"**
+
+Result: the dashboard stays visible while the Kindle sleeps and uses almost no battery. The trade-off is that it is **frozen** while asleep.
+Nothing refreshes (Wi-Fi is off), and the data updates when you wake it and it syncs.
+
+To keep it awake instead, raise **Autosuspend timeout** (KOReader's *Device* settings; allowed range 1 minute to 24 hours). Expect much shorter battery
+life, so keep it on a charger. KOReader has no "never" option for this, and we did not verify the real-world battery cost.
+
+### Other limitations
 - **No background wake.** The Kindle's Wi-Fi sleeps with the screen. Sync happens when you open the dashboard, tap Sync, when Wi-Fi reconnects,
   and on a timer while KOReader is awake and online. We did not find a supported way for KOReader to wake the device on a schedule,
   though we did not search exhaustively.
